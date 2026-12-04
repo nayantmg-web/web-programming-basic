@@ -1,0 +1,42 @@
+
+rows = int(input("Enter number of rows (3-6): "))
+
+if rows < 3 or rows > 6:
+    print("Error: Please enter a number between 3 and 6.")
+
+else:
+    print("NUMBER PATTERN STUDIO")
+
+    # Count from 1 to the chosen number
+    print("Counting:", end=" ")
+    for i in range(1, rows + 1):
+        print(i, end=" ")
+    print()
+
+    # Display even numbers
+    print("Even numbers:", end=" ")
+    for i in range(2, (rows * 2) + 1, 2):
+        print(i, end=" ")
+    print()
+
+    # Calculate the sum
+    total = 0
+    for i in range(1, rows + 1):
+        total += i
+    print("Sum:", total)
+
+    # Number triangle
+    print("Number triangle:")
+    for row in range(1, rows + 1):
+        for col in range(1, row + 1):
+            print(col, end="")
+        print()
+
+    # Star triangle
+    print("Star triangle:")
+    for row in range(1, rows + 1):
+        for col in range(1, row + 1):
+            print("*", end="")
+        print()
+
+        
